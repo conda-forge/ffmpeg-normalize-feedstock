@@ -1,5 +1,5 @@
 {% set name = "ffmpeg-normalize" %}
-{% set version = "1.45.3" %}
+{% set version = "1.45.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/slhck/ffmpeg-normalize/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: dedf2ad79592bfe948388c11c2a29c228c58902e73043767816bd44747a850ea
+  sha256: d988fb210eb9220e75b92fa952824eedc66af5a8ebc1e691986dab643afcbdc2
 
 build:
   noarch: python
