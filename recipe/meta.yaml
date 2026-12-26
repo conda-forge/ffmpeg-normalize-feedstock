@@ -1,5 +1,5 @@
 {% set name = "ffmpeg-normalize" %}
-{% set version = "1.47.2" %}
+{% set version = "1.47.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://github.com/slhck/ffmpeg-normalize/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 6454949b6a25bb860ff19b8b503a6e02a75467b68d52c4ac184dfee879919c6e
+  sha256: 585215a16a349edd240322ca11ae804ae10e01eed465f3c8f878f2c30bc14fad
 
 build:
   noarch: python
   number: 0
-  script: {{ PYTHON }} -m pip install . -vv
+  script: {{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
   entry_points:
     - ffmpeg-normalize = ffmpeg_normalize.__main__:main
 
@@ -23,7 +23,7 @@ requirements:
     - uv-build >=0.8.14,<1.0.0
   run:
     - python >={{ python_min }}
-    - ffmpeg-progress-yield >=1.0.1
+    - ffmpeg-progress-yield >=1.1.5
     - mutagen >=1.47.0
     - rich >=13.7.0
     - rich-argparse >=1.5.0
@@ -50,7 +50,7 @@ about:
     EBU R128 loudness normalization procedure. It can also perform RMS-based
     normalization (where the mean is lifted or attenuated), or peak
     normalization to a certain target level.
-    An external installation of ffmpeg is reuqired.
+    An external installation of ffmpeg is required.
   doc_url: https://github.com/slhck/ffmpeg-normalize/blob/master/README.md
   dev_url: https://github.com/slhck/ffmpeg-normalize/
 
