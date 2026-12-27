@@ -18,7 +18,7 @@ This program normalizes media files to a certain loudness level using the
 EBU R128 loudness normalization procedure. It can also perform RMS-based
 normalization (where the mean is lifted or attenuated), or peak
 normalization to a certain target level.
-An external installation of ffmpeg is reuqired.
+An external installation of ffmpeg is required.
 
 
 Current build status
